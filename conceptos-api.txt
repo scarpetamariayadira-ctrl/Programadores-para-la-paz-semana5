@@ -1,0 +1,3 @@
+Esta ruta POST recibe información que el usuario envía, la procesa y confirma que llegó bien.
+En una comunidad sirve para enviar reportes de problemas, alertas o solicitudes, dejando todo registrado y organizado.
+

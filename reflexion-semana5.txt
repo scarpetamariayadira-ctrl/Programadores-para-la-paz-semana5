@@ -1,0 +1,20 @@
+Las APIs son fundamentales porque
+permiten que distintas herramientas y
+sistemas se conecten entre sí de forma
+ordenada. Gracias a ellas, una
+comunidad puede crear un sistema
+donde cualquiera envíe reportes,
+alertas o información desde su celular
+o página web. Todo queda guardado y
+estructurado, no se pierde nada y se
+puede consultar después. Se evita la
+confusión y se centraliza la
+información en un solo lugar. Además,
+al usar tecnologías abiertas, cualquier
+grupo puede adaptarlo a sus
+necesidades sin depender de
+empresas externas. Así se crea una red
+de información propia, segura y útil
+para todos. Facilita la organización, la
+ayuda mutua y la toma de decisiones
+basada en datos reales.
